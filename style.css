@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #001f3f, #003366);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-top: 20px;
+    border: 3px solid #ffcc00;
+}
+
+h1 {
+    margin: 10px 0 5px;
+}
+
+.title {
+    font-size: 16px;
+    color: #ccc;
+}
+
+.button {
+    background: #ffcc00;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.quote {
+    margin: 20px 0;
+    font-style: italic;
+    font-size: 16px;
+}
+
+.quote span {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.services {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.services button {
+    background: #004080;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.services button:hover {
+    background: #0059b3;
+}
+
+.contact {
+    color:#ccc;
+    margin: 20px 0;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 14px;
+}
